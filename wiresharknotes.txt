@@ -1,0 +1,15 @@
+
+
+I opened Wireshark on my Windows network interface (WiFi/Ethernet) and began capturing packets. During the Nmap scan, I observed:
+
+1. SYN packets sent by Nmap to multiple devices in the network.
+2. SYN/ACK responses from open ports on the TP-Link device (ports 22, 23, 53, 80, 1900).
+3. RST packets from devices that had all ports closed.
+4. UPnP broadcast packets related to port 1900.
+5. DNS packets responding on port 53.
+6. HTTP packets appearing when scanning port 80.
+7. Telnet-related packet responses from port 23.
+8. The packet activity increased while the Nmap scan was running.
+9. When the scan stopped, packet activity went back to normal.
+
+These observations matched the Nmap results and confirmed that these ports were open on the TP-Link router device.
